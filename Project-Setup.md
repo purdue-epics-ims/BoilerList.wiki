@@ -6,8 +6,6 @@ This project is written using Python 2. Use the Python 2 versions of these comma
     virtualenv venv
 ## Enter the virtual environment
     source venv/bin/activate
-## Leave the virtual environment
-    deactivate
 ## Install packages
     pip install -r requirements.txt
 ## Populate the database
@@ -25,3 +23,7 @@ The secret settings file contains sensitive settings that shouldn't be tracked b
 In `johnslist/`, copy `secret_settings.py.template` to `secret_settings.py` and set the variables inside.
 ## Run the server
     python manage.py runserver
+## Terminate the server
+    CTRL-C
+## Leave the virtual environment
+    deactivate
