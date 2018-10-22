@@ -2,7 +2,7 @@ This project is written using Python 2. Use the Python 2 versions of these comma
 
 ## Setting up venv
     sudo apt-get virtualenv
-## venv is a directory to place the new virtual environment.
+## Create a new directory to place the new virtual environment.
     virtualenv venv
 ## Enter the virtual env
     source venv/bin/activate
