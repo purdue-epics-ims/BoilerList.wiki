@@ -1,11 +1,13 @@
 This project is written using Python 2. Use the Python 2 versions of these commands, if applicable.
 
 ## Setting up venv
-    sudo apt-get virtualenv
-## Create a new directory to place the new virtual environment.
+    sudo pip install virtualenv
+## Create a new directory to place the new virtual environment
     virtualenv venv
-## Enter the virtual env
+## Enter the virtual environment
     source venv/bin/activate
+## Leave the virtual environment
+    deactivate
 ## Install packages
     pip install -r requirements.txt
 ## Populate the database
