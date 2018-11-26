@@ -1,1 +1,1 @@
-Review the tabs on the right for information about this project.
+All Rights Reserved EPICS IMS 2018
