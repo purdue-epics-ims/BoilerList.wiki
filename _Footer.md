@@ -1,1 +1,1 @@
-Review the tabs on the left for information about this project.
+Review the tabs on the right for information about this project.
