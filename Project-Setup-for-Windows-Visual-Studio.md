@@ -33,6 +33,10 @@ Environment Set Up:
   12. Check Customize Project Type
   13. Select Django Web Project and click Finish
   14. Adding Virtual Environment(in Solution Explorer)
-  15. Right click Python Environment and click “Add   Virtual Environment”
-  1. Right click Python Environment and click “Add   Virtual Environment” 
+      * Right click Python Environment and click “Add Virtual Environment”
+        * A requirement.txt should have been detected and already checked
+        * If not detected, right click env and install requirement.txt after
+      * Click Create
+      * Note: expand Python Environment. If you have more than one environment, right click env and select `Activate Environment`.You now should be able to see a green triangle on the top left corner of the icon. If you only have one environment, do nothing.
+*Steps to set up project in Mac/Linux, please refer to wiki tab
   
