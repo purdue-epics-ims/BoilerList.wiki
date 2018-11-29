@@ -18,5 +18,22 @@
         * If not detected, right click env and install requirement.txt after
       * Click Create
       * Note: expand Python Environment. If you have more than one environment, right click env and select `Activate Environment`.You now should be able to see a green triangle on the top left corner of the icon. If you only have one environment, do nothing.
+  15. Right click PY Boilerlist
+  16. Open Command Prompt Here
+  17. If there is a change in the back end 
 
+      Enter in `python manage.py makemigrations` 
+
+      Enter in `python manage.py migrate`
+
+  18. If there is a change in the front end 
+
+      Enter in `python manage.py makemigrations main`
+
+      Enter in `python manage.py migrate main`
+
+  19. Close Command Prompt 
+  19. Run Server
+      Click on the Green > to run (windows visual studio)
+      
   
