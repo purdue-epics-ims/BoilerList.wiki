@@ -1,6 +1,5 @@
 Welcome to the BoilerList wiki!
 
-Environment Set Up:
 * Prerequisites
   1. Internet Connection
   2. Computer
