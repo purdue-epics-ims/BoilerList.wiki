@@ -18,5 +18,12 @@ Environment Set Up:
   3. Open Slack
   4. Enter #boilerlist channel
   5. Essential information for the setup is found in the pinned items
+* Steps to set up Project in Windows Visual Studio
+  Follow the steps in the Wiki page on GitHub: 
+
+  https://github.com/purdue-epics-ims/BoilerList/wiki/Project-Setup-for-Windows-Visual-Studio
 * Steps to set up project in Mac/Linux
-  Please refer to https://github.com/purdue-epics-ims/BoilerList/wiki/Project-Setup-for-Mac-Linux
+
+  Follow the steps in the Wiki page on GitHub: 
+  
+  https://github.com/purdue-epics-ims/BoilerList/wiki/Project-Setup-for-Mac-Linux
