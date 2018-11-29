@@ -38,5 +38,5 @@ Environment Set Up:
         * If not detected, right click env and install requirement.txt after
       * Click Create
       * Note: expand Python Environment. If you have more than one environment, right click env and select `Activate Environment`.You now should be able to see a green triangle on the top left corner of the icon. If you only have one environment, do nothing.
-*Steps to set up project in Mac/Linux, please refer to wiki tab
+
   
