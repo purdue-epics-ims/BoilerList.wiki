@@ -34,6 +34,6 @@
 
   19. Close Command Prompt 
   19. Run Server
-      Click on the Green trianble `> Web Server` to run (windows visual studio)
+      Click on the Green trianble `> Web Server` to run in Windows Visual Studio
       
   
